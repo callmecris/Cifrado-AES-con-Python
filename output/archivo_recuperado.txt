@@ -1,0 +1,11 @@
+CONFIDENCIAL - Laboratorio de Ciberseguridad
+Universidad de los Andes
+Asignatura: Ciberseguridad
+
+Este es un documento de prueba con información confidencial que debe ser
+transferido de forma segura a través de un servidor FTP.
+
+Datos de prueba:
+- Usuario: usuario_secreto_42
+- Token de acceso: 9a8b7c6d5e4f3a2b1c0d
+- Mensaje clasificado: La transferencia en texto plano mediante FTP es vulnerable a intercepción en Wireshark. El cifrado AES-256-GCM protege la confidencialidad y garantiza la integridad de los datos.
